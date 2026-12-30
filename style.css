@@ -961,7 +961,7 @@ footer .mono {
   backdrop-filter: blur(10px);
 }
 
-.pdf-modal.open,
+.pdf-modal.active,
 .presentation-modal.open {
   display: flex;
 }
